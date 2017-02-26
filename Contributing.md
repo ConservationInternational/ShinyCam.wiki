@@ -6,6 +6,24 @@ Check the [GitHub Issue Tracker](https://github.com/ConservationInternational/Sh
 
 Fork a copy of the ShinyCam repo at GitHub, make your modifications, and open a pull request. The Tech Leads will review pull requests and merge code contributions to master branch.
 
+## Task Categories
+
+Issues in the Issue Tracker are divided into three task categories: `User Interface`, `ETL and Data Exploration`, and `Statistical Modeling`. You can see which issues fall under which category via the [Projects](https://github.com/ConservationInternational/ShinyCam/projects) page, or tags in the Issue Tracker.
+
+### User Interface 
+
+Tasks in this category involve implementing best practices in data visualization and dashboard design so as to maximize ease-of-use and user experience for wildlife land managers. 
+
+**Relevant skills:** R, Shiny, Leaflet
+
+**Tech Lead:** Seward Lee `@sewardlee`
+
+### ETL and Data Exploration
+
+Tasks in this category involve 
+
+### Statistical Modeling
+
 ## Reporting Bugs
 
-To report bugs, file a new issue on the [Issue Tracker](https://github.com/ConservationInternational/ShinyCam/issues). 
+To report bugs, file a new issue on the [Issue Tracker](https://github.com/ConservationInternational/ShinyCam/issues). If possible, label the new issue with the appropriate tag to indicate which task category it falls under. 
