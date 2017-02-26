@@ -8,7 +8,7 @@ Fork a copy of the ShinyCam repo at GitHub, make your modifications, and open a 
 
 ## Task Categories
 
-Issues in the Issue Tracker are divided into three task categories: `User Interface`, `ETL and Data Exploration`, and `Statistical Modeling`. You can see which issues fall under which category via the [Projects](https://github.com/ConservationInternational/ShinyCam/projects) page, or tags in the Issue Tracker.
+Issues in the Issue Tracker are divided into three task categories: `User Interface`, `ETL and Data Exploration`, and `Statistical Modeling`. You can identify each issue's respective task category via the [Projects](https://github.com/ConservationInternational/ShinyCam/projects) page, or tags in the Issue Tracker.
 
 ### Category #1: User Interface 
 
