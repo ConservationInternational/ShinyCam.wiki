@@ -9,18 +9,3 @@ Fork a copy of the ShinyCam repo at GitHub, make your modifications, and open a 
 ## Reporting Bugs
 
 To report bugs, file a new issue on the [Issue Tracker](https://github.com/ConservationInternational/ShinyCam/issues). 
-
-## Further Questions
-
-If you have further questions, join our [Slack channel](https://datakind-sf-bayarea.slack.com/messages/ci-project/), and the Tech Leads will be happy to answer your questions :)
-
-## Contact
-
-#### DKSF Data Ambassador
-* Sean Mandell `@sean.mandell`
-
-#### Tech Leads
-* Seward Lee  `@sewardlee` 
-* Alex Rodriguez `@arodriguezca` 
-* Gabriela Choy `@gchoy` 
-* Deepthi Duddempudi `@deepthi`
