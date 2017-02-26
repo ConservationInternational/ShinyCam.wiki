@@ -1,6 +1,4 @@
-Welcome to the ShinyCam wiki!
-
-[Brief introduction to ShinyCam Project]
+Welcome to the ShinyCam wiki! Please join Conservation International and DataKind SF to protect the planet with data science and wildlife analytics.
 
 ## Table of Contents
 
