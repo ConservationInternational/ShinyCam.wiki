@@ -5,6 +5,6 @@ Please join Conservation International and DataKind SF to protect the planet wit
 ## Table of Contents
 
 * [Introduction](https://github.com/ConservationInternational/ShinyCam/wiki/Introduction)
-* Data Dictionary
+* [Data Dictionary](https://github.com/ConservationInternational/ShinyCam/wiki/Data-Dictionary)
 * [MORE AS NEEDED]
 * [Contributing](https://github.com/ConservationInternational/ShinyCam/wiki/Contributing)
