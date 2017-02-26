@@ -1,18 +1,18 @@
 Thank you for your interest, and please contribute! We are always looking for data scientists to apply their talents toward ensuring a healthy and productive planet for everyone.
 
-## Hacking the Code
+## How to Contribute
 
 Check the [GitHub Issue Tracker](https://github.com/ConservationInternational/ShinyCam/issues) for outstanding bugs that need to be patched and features that need to be added. To address a particular issue, assign yourself as an `Assignee` under the respective issue. 
 
 Fork a copy of the ShinyCam repo at GitHub, make your modifications, and open a pull request. The Tech Leads will review pull requests and merge code contributions to master branch.
 
-## Further Questions
-
-If you have further questions, join our [Slack channel](https://datakind-sf-bayarea.slack.com/messages/ci-project/), and the Tech Leads will be happy to answer your questions :)
-
 ## Reporting Bugs
 
 To report bugs, file a new issue on the [Issue Tracker](https://github.com/ConservationInternational/ShinyCam/issues). 
+
+## Further Questions
+
+If you have further questions, join our [Slack channel](https://datakind-sf-bayarea.slack.com/messages/ci-project/), and the Tech Leads will be happy to answer your questions :)
 
 ## Contact
 
