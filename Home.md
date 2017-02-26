@@ -8,3 +8,4 @@ Please join Conservation International and DataKind SF to protect the planet wit
 * [Data Dictionary](https://github.com/ConservationInternational/ShinyCam/wiki/Data-Dictionary)
 * [MORE AS NEEDED]
 * [Contributing](https://github.com/ConservationInternational/ShinyCam/wiki/Contributing)
+* [Contact](https://github.com/ConservationInternational/ShinyCam/wiki/Contact)
