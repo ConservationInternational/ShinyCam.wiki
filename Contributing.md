@@ -20,7 +20,7 @@ If you have further questions, join our [Slack channel](https://datakind-sf-baya
 * Sean Mandell `@sean.mandell`
 
 #### Tech Leads
-* Seward Lee  `@seward.lee` 
+* Seward Lee  `@sewardlee` 
 * Alex Rodriguez `@arodriguezca` 
 * Gabriela Choy `@gchoy` 
 * Deepthi Duddempudi `@deepthi`
