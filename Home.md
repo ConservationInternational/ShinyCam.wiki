@@ -4,7 +4,7 @@ Welcome to the ShinyCam wiki!
 
 ## Table of Contents
 
-* Introduction
+* [Introduction](https://github.com/ConservationInternational/ShinyCam/wiki/Introduction)
 * Data Dictionary
 * [MORE AS NEEDED]
 * [Contributing](https://github.com/ConservationInternational/ShinyCam/wiki/Contributing)
