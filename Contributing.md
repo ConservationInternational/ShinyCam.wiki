@@ -10,7 +10,7 @@ Fork a copy of the ShinyCam repo at GitHub, make your modifications, and open a 
 
 Issues in the Issue Tracker are divided into three task categories: `User Interface`, `ETL and Data Exploration`, and `Statistical Modeling`. You can see which issues fall under which category via the [Projects](https://github.com/ConservationInternational/ShinyCam/projects) page, or tags in the Issue Tracker.
 
-### User Interface 
+### Category #1: User Interface 
 
 Tasks in this category involve implementing best practices in data visualization and dashboard design so as to maximize ease-of-use and user experience for wildlife land managers. 
 
@@ -18,11 +18,21 @@ Tasks in this category involve implementing best practices in data visualization
 
 **Tech Lead:** Seward Lee `@sewardlee`
 
-### ETL and Data Exploration
+### Category #2: ETL and Data Exploration
 
-Tasks in this category involve 
+Tasks in this category involve cleaning datasets from CI's projects and calculating metrics that allow land managers and CI staff to quickly find answers to administrative and camera-related questions.
 
-### Statistical Modeling
+**Relevant skills:** R, some Python/pandas helpful
+
+**Tech Lead:** Gabriela Choy `@gchoy`
+
+### Category #3: Statistical Modeling
+
+Tasks in this category involve adding statistical modeling functionalities to the ShinyCam app, allowing users to better study and forecast ecological trends. 
+
+**Relevant skills:** R
+
+**Tech Lead:** Alex Rodriguez `@arodriguezca`
 
 ## Reporting Bugs
 
