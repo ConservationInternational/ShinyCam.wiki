@@ -10,4 +10,8 @@ ShinyCam works with metadata of photos captured by camera traps deployed in cons
 
 ### Tropical Ecology Assessment and Monitoring (TEAM) Network 
 
+[ADD CONTENT]
+
 ### Marin Wildlife Picture Index Project (MWPIP)
+
+[ADD CONTENT]
