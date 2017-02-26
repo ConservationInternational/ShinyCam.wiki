@@ -7,4 +7,4 @@ Welcome to the ShinyCam wiki!
 * Introduction
 * Data Dictionary
 * [MORE AS NEEDED]
-* Contributing
+* [Contributing](https://github.com/ConservationInternational/ShinyCam/wiki/Contributing)
