@@ -4,4 +4,4 @@ ShinyCam is a software application that provides interactive dashboards for the 
 
 The ShinyCam Project is a collaboration between [Conservation International](http://www.conservation.org/Pages/default.aspx) (CI) and [DataKind San Francisco](http://www.datakind.org/chapters/datakind-sf) (DKSF). ShinyCam originated as a project developed at DKSF's August 2016 DataDive. See the [DataKind blog post](http://www.datakind.org/blog/datakind-san-franciscos-third-datadive) regarding the DataDive for more information.
 
-ShinyCam is built using the [R language](https://www.r-project.org/) and [Shiny web framework](https://shiny.rstudio.com/). 
+ShinyCam is primarily built using the [R language](https://www.r-project.org/) and [Shiny web framework](https://shiny.rstudio.com/). 
