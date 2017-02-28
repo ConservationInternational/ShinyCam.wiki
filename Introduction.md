@@ -14,4 +14,4 @@ The [Tropical Ecology Assessment and Monitoring (TEAM) Network](http://www.teamn
 
 ### Marin Wildlife Picture Index Project (MWPIP)
 
-The [Marin Wildlife Picture Index Project (MWPIP)](http://www.marincountyparks.org/depts/pk/our-work/os-main-projects/marin-wildlife) is a project that combines statistical analysis of photos from wildlife cameras with other environmental data to help land managers understand wildlife on Mount Tamalpais. With data collected from the cameras, land managers can establish baseline population figures, identify wildlife "hotspots" and crucial corridors for movement, and begin to assess trends in populations. 
+The [Marin Wildlife Picture Index Project (MWPIP)](http://www.marincountyparks.org/depts/pk/our-work/os-main-projects/marin-wildlife) is a project that combines statistical analysis of photos from wildlife cameras with other environmental data to help land managers understand wildlife on Mount Tamalpais. With data collected from the cameras, land managers can establish baseline population figures, identify wildlife "hotspots" and crucial corridors for movement, and begin to assess trends in wildlife populations. 
