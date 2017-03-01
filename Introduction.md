@@ -1,4 +1,4 @@
-ShinyCam is a software application that provides interactive dashboards for the wildlife monitoring community to track the health and status of animal populations around the world. Using camera trap data collected from CI-affiliated projects, ShinyCam provides metrics, charts, and heat maps that surface important patterns that land managers need to understand the state of wildlife on their lands.
+ShinyCam is a software application that provides interactive dashboards for the wildlife monitoring community to track the health and status of animal populations. Using camera trap data collected from CI-affiliated projects, ShinyCam provides metrics, charts, and heat maps that surface important patterns for land managers to understand the state of wildlife on their lands.
 
 The ShinyCam Project is a collaboration between [Conservation International](http://www.conservation.org/Pages/default.aspx) (CI) and [DataKind San Francisco](http://www.datakind.org/chapters/datakind-sf) (DKSF). ShinyCam originated as a project developed at DKSF's August 2016 DataDive. See the [DataKind blog post](http://www.datakind.org/blog/datakind-san-franciscos-third-datadive) regarding the DataDive for more information.
 
@@ -6,7 +6,7 @@ ShinyCam is primarily built using the [R language](https://www.r-project.org/) a
 
 ## Project Background
 
-ShinyCam works with the metadata of photos captured by camera traps deployed in conservation areas. The data come from the following projects: 
+ShinyCam works with the metadata of photos captured by camera traps deployed in conservation areas. ShinyCam currently uses data from the following projects: 
 
 ### Tropical Ecology Assessment and Monitoring (TEAM) Network 
 
@@ -14,4 +14,4 @@ The [Tropical Ecology Assessment and Monitoring (TEAM) Network](http://www.teamn
 
 ### Marin Wildlife Picture Index Project (MWPIP)
 
-The [Marin Wildlife Picture Index Project (MWPIP)](http://www.marincountyparks.org/depts/pk/our-work/os-main-projects/marin-wildlife) is a project that combines statistical analysis of photos from wildlife cameras with other environmental data to help land managers understand wildlife on Mount Tamalpais. With data collected from the cameras, land managers can establish baseline population figures, identify wildlife "hotspots" and crucial corridors for movement, and begin to assess trends in wildlife populations. 
+The [Marin Wildlife Picture Index Project (MWPIP)](http://www.marincountyparks.org/depts/pk/our-work/os-main-projects/marin-wildlife) is a project that combines statistical analysis of wildlife camera photos  with other environmental data to help land managers understand wildlife on California's Mount Tamalpais. With data collected from the cameras, land managers can establish baseline population figures, identify wildlife "hotspots" and crucial corridors for movement, and begin to assess trends in wildlife populations. 
