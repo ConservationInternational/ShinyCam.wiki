@@ -1,12 +1,7 @@
 Data for this project is stored in a [Google Drive folder](https://drive.google.com/drive/folders/0BzoemeOsgjRIb2R1ZWo5YjBCRHc). Please contact the Tech Leads if you would like to request access permissions.
 
-* Camera csv file:
+* Camera csv file 
 
-| Form Value     | Definition                                                                                                                                                        | Data Type                  | Values List | Example             | Required | Rules/Comments |
-|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|-------------|---------------------|----------|----------------|
-| Project ID     | An internal identification for the project. It should be a relatively short name that makes the project unique among other prorjects for the user or organization | String                     | None        | San Pablo Reserve   | Yes      |                |
-| Camera ID      | An internal identification that makes this camera unique among other camera traps. For example, some camera trap projects will label a camera with a  code CT103. | String                     | None        | CT104               | Yes      |                |
-| Make           | Manufacturer of the camera                                                                                                                                        | String                     | None        | Reconyx             | Yes      |                |
-| Model          | The model of the camera                                                                                                                                           | String                     | None        | H850                | No       |                |
-| Serial Number  | The serial number of the camera trap. This can also be used as the Camera id.                                                                                     | String                     | None        | 12348571            | No       |                |
-| Year Purchased | Year the camera was purchased.                                                                                                                                    | Date (yyyy-mm-dd hh:mm:ss) | None        | 2016-05-11 06:55:11 | No       |                |
+* Deployments csv file
+
+* Images csv file 
