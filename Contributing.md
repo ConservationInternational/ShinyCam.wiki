@@ -2,9 +2,13 @@ Thank you for your interest, and please contribute! We are always looking for da
 
 ## How to Contribute
 
-Check the [GitHub Issue Tracker](https://github.com/ConservationInternational/ShinyCam/issues) for outstanding bugs that need to be patched and features that need to be added. To address a particular issue, assign yourself as an `Assignee` under the respective issue. Comment within the relevant issue page if you have issue-specific questions or comments, such as requests for clarification relating to feature specs or how work should be divided among volunteers working on the same issue.
+1. Check the [GitHub Issue Tracker](https://github.com/ConservationInternational/ShinyCam/issues) for outstanding bugs that need to be patched and features that need to be added.
+2. To address a particular issue, assign yourself as an `Assignee` under the respective issue. (Tags may help you choose which issue you're interested in.)
+3. Fork a copy of the ShinyCam repo at GitHub, make your modifications, and open a pull request. The Tech Leads will review pull requests and merge code contributions to the master branch.
 
-Fork a copy of the ShinyCam repo at GitHub, make your modifications, and open a pull request. The Tech Leads will review pull requests and merge code contributions to the master branch.
+**If you have questions or comments:** Comment within the relevant Issue page (where you set your self as an `Assignee`) if you have issue-specific questions or comments, such as requests for clarification relating to feature specs or how work should be divided among volunteers working on the same issue. Feel free to ping #ci-project or one of the Tech Leads if you have general questions or comments on the collaboration process!
+
+
 
 ## Task Categories
 
