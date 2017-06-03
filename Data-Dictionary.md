@@ -1,5 +1,5 @@
 ## Data Location:
-Data for this project is stored in a [Google Drive folder](https://drive.google.com/drive/folders/0B_xWBYveFIdUMjhvRUQ5UURIN2M). Please contact the Tech Leads if you would like to request access permissions.
+Data for this project is stored in a [Google Drive folder](https://drive.google.com/drive/folders/0B3DXdzKxrLapdTZ0SFdDd1ZwdmM). Please contact the Tech Leads if you would like to request access permissions.
 
 ## Data Dictionaries:
  
