@@ -4,6 +4,7 @@ Data for this project is stored in a [Google Drive folder](https://drive.google.
 ## Data Dictionaries:
  
 ### Camera csv file 
+This file consists of technical specs of the camera equipment deployed in the field. 
 
 | Form Value     | Definition                                                                                                                                                        | Data Type                  | Values List | Example             | Required | Rules/Comments |
 |----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|-------------|---------------------|----------|----------------|
@@ -15,6 +16,7 @@ Data for this project is stored in a [Google Drive folder](https://drive.google.
 | Year Purchased | Year the camera was purchased.                                                                                                                                    | Date (yyyy-mm-dd hh:mm:ss) | None        | 2016-05-11 06:55:11 | No       |                |
 
 ### Deployments csv file
+This file consists of experimental details for each camera trap deployment. 
 
 | Form Value                   | Definition                                                                                                                                                                                                                                                                                                                                      | Data Type                  | Values List                                                                                                                                                          | Example                  | Reqiured | Rules/Comments |
 |------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|----------|----------------|
@@ -37,6 +39,7 @@ Data for this project is stored in a [Google Drive folder](https://drive.google.
 | Camera Failure Details       | Details the status of the camera after the named deployment; standardized list                                                                                                                                                                                                                                                                  | String                     | Camera Functioning,Unknown Failure,Vandalism/Theft,Memory Card/Film Failure,Camera Hardware Failure,Wildlife Damage                                                  | Camera Functioning       | Yes      |                |
 
 ### Images csv file 
+This file consists of metadata of wildlife photos taken by the camera traps, as well as information produced by wildlife experts after examining the photos.
 
 | Form Value                 | Definition                                                                        | Data Type                  | Values List                                                                                                                           | Example                    | Required                    | Rules/Comments |
 |----------------------------|-----------------------------------------------------------------------------------|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------|----------------------------|-----------------------------|----------------|
