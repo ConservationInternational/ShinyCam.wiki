@@ -1,7 +1,12 @@
-## Data Location:
+Data ingested and utilized by the ShinyCam app include:
+
+* Camera trap data
+* Conservation area shapefiles 
+* [more]
+
 Data for this project is stored in a [Google Drive folder](https://drive.google.com/drive/folders/0B3DXdzKxrLapdTZ0SFdDd1ZwdmM). Please contact the Tech Leads if you would like to request access permissions.
 
-## Data Dictionaries:
+## Camera Trap Data:
  
 ### Camera csv file 
 This file consists of technical specs of the camera equipment deployed in the field. 
