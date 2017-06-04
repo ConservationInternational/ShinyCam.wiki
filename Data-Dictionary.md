@@ -1,7 +1,7 @@
 Data ingested and utilized by the ShinyCam app currently include:
 
-* TEAM Camera trap data
-* Marin Camera trap data
+* TEAM camera trap data
+* Marin camera trap data
 * Conservation area shapefiles 
 * Species taxonomy data
 
