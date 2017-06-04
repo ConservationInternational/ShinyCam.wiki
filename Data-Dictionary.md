@@ -10,6 +10,48 @@ Data for this project is stored in a [Google Drive folder](https://drive.google.
 ## TEAM Camera Trap Data:
 Camera trap data associated with the TEAM project are currently available in one CSV file, named `Terrestrial_Vertebrate.csv`. 
 
+| Form Value                    | Definition                                                                       | Data Type                  | Example                                 |
+|-------------------------------|----------------------------------------------------------------------------------|----------------------------|-----------------------------------------|
+| ID                            | Unique ID for each photo in dataset.                                             | Numeric                    | 426758                                  |
+| Site Name                     | Name of site where photo was taken.                                              | String                     | Yasuni                                  |
+| Sampling Unit Name            |                                                                                  | String                     | CT-YAS-1-01                             |
+| Latitude                      | Latitude of deployment location.                                                 | Numeric                    | -0.6092808                              |
+| Longitude                     | Longitude of deployment location                                                 | Numeric                    | -76.45798                               |
+| Sampling Period               |                                                                                  |                            | 2011.01                                 |
+| Photo Type                    | Type of photo that was taken (e.g. Animal, Unknown)                              | String                     | Animal                                  |
+| Photo Date                    | Date photo was taken.                                                            | Date (yyyy-mm-dd)          | 2011-04-10                              |
+| Photo Time                    | Time photo was taken.                                                            | Time (hh:mm:ss)            | 23:18:17                                |
+| Raw Name                      | Name of JPG file.                                                                | String                     | IMG_0002.JPG                            |
+| Photo Notes                   | Notes relating to photo.                                                         | String                     |                                         |
+| Photo ID URL                  | URL to download photo.                                                           | String                     |                                         |
+| Class                         | Biological taxonomy level.                                                       | String                     | MAMMALIA                                |
+| Order                         | Biological taxonomy level.                                                       | String                     | RODENTIA                                |
+| Family                        | Biological taxonomy level.                                                       | String                     | CUNICULIDAE                             |
+| Genus                         | Biological taxonomy level.                                                       | String                     | Cuniculus                               |
+| Species                       | Biological taxonomy level.                                                       | String                     | paca                                    |
+| Number of Animals             | Count of animals in image.                                                       | Numeric                    | 1                                       |
+| Person Identifying the Photo  | First and last name of person who identified photo.                              | String                     | John Doe                                |
+| Camera Serial Number          | Serial number of the camera track.                                               | String                     | P900DD114014965                         |
+| Memory Card Serial Number     |                                                                                  | String                     | CT-YAS-01                               |
+| Camera Notes                  |                                                                                  | String                     |                                         |
+| Camera Start Date and Time    | The date the camera was activated and starting recorded observations.            | Date (yyyy-mm-dd hh:mm:ss) | 2011-04-10 16:00:00                     |
+| Camera End Date and Time      | The date the camera was picked up.                                               | Date (yyyy-mm-dd hh:mm:ss) | 2011-05-10 07:43:55                     |
+| Person setting up the Camera  | First and last name of person setting up camera.                                 | String                     | John Doe                                |
+| Person picking up the Camera  | First and last name of person picking up the camera.                             | String                     | John Doe                                |
+| Camera Make                   | Manufacturer of camera.                                                          | String                     |                                         |
+| Camera Model                  | Model of camera.                                                                 | String                     |                                         |
+| Flash                         |                                                                                  | Numeric                    |                                         |
+| Exposure Time                 | Length of time digital sensor in camera exposed to light. In fraction of second. | String                     | 1/30                                    |
+| Sequence Info                 |                                                                                  | String                     | P900DD11014965                          |
+| Triplet Number                |                                                                                  | String                     | 1 of 10                                 |
+| Moon Phase                    | Shape of the moon when photo was taken.                                          | String                     | First Quarter                           |
+| Temperature                   | Temperature when photo was taken, in Celsius.                                    | Numeric                    | 20                                      |
+| Protocol Version              |                                                                                  | String                     | Terrestrial Vertebrate-1                |
+| Data Set Creator Institutions | Research institution of data set creator.                                        | String                     | Smithsonian Tropical Research Institute |
+| Data Set Creator Scientist    | First and last name of person who collected data.                                | String                     | John Doe                                |
+| Data Set Contact              | First and last name of contact person.                                           | String                     | John Doe                                |
+| Data Level                    |                                                                                  | String  
+
 ## Marin Camera Trap Data:
 Camera trap data associated with the Marin project are available for each conservation area of interest in the form of three CSV files, labeled: `Camera`, `Deployments`, and `Images`.
  
