@@ -74,3 +74,6 @@ This file consists of metadata of wildlife photos taken by the camera traps, as 
 GIS shapefiles are currently used by the ShinyCamp app to define park boundaries associated with the Marin Project. See [here](http://doc.arcgis.com/en/arcgis-online/reference/shapefiles.htm) for more information relating to shapefiles.
 
 ## Species Taxonomy Data: 
+The ShinyCam app ingests data relating to species name, taxonomy, and conservation status from two CSV files:
+* `taxonomy_scientific_name_20160813.csv`
+* `taxonomy_red_list_status_20160813.csv`
