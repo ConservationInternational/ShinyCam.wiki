@@ -1,16 +1,17 @@
-Data ingested and utilized by the ShinyCam app include:
+Data ingested and utilized by the ShinyCam app currently include:
 
 * TEAM Camera trap data
 * Marin Camera trap data
 * Conservation area shapefiles 
-* Taxonomy data
+* Species taxonomy data
 
 Data for this project is stored in a [Google Drive folder](https://drive.google.com/drive/folders/0B3DXdzKxrLapdTZ0SFdDd1ZwdmM). Please contact the Tech Leads if you would like to request access permissions.
 
-## TEAM Camera Trap Data: 
+## TEAM Camera Trap Data:
+Camera trap data associated with the TEAM project are currently available in one CSV file, named `Terrestrial_Vertebrate.csv`. 
 
 ## Marin Camera Trap Data:
-Camera trap data associated with the Marin project is available for each conservation area of interest in the form of three CSV files, labeled: `Camera`, `Deployments`, and `Images`.
+Camera trap data associated with the Marin project are available for each conservation area of interest in the form of three CSV files, labeled: `Camera`, `Deployments`, and `Images`.
  
 ### Camera csv file 
 This file consists of technical specs of the camera equipment deployed in the field. 
@@ -68,3 +69,8 @@ This file consists of metadata of wildlife photos taken by the camera traps, as 
 | Count                      | Number of animal per species in the image                                         | Numeric                    |                                                                                                                                       |                            | Yes                         |
 | Animal recognizable (Y/N)  | Was the animal recognizable?                                                      | String                     | Yes,No                                                                                                                                |                            | No                          |
 | individual Animal notes    | Notes about the animal and/or the image itself                                    | String                     |                                                                                                                                       |                            | No                          |
+
+## Conservation Area Shapefiles:
+GIS shapefiles are currently used by the ShinyCamp app to define park boundaries associated with the Marin Project. See [here](http://doc.arcgis.com/en/arcgis-online/reference/shapefiles.htm) for more information relating to shapefiles.
+
+## Species Taxonomy Data: 
