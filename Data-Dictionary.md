@@ -50,7 +50,7 @@ Camera trap data associated with the TEAM project are currently available in one
 | Data Set Creator Institutions | Research institution of data set creator.                                        | String                     | Smithsonian Tropical Research Institute |
 | Data Set Creator Scientist    | First and last name of person who collected data.                                | String                     | John Doe                                |
 | Data Set Contact              | First and last name of contact person.                                           | String                     | John Doe                                |
-| Data Level                    |                                                                                  | String  
+| Data Level                    |                                                                                  | String                     | Level 0                                 |
 
 ## Marin Camera Trap Data:
 Camera trap data associated with the Marin project are available for each conservation area of interest in the form of three CSV files, labeled: `Camera`, `Deployments`, and `Images`.
