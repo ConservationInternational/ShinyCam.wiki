@@ -5,7 +5,7 @@ Data ingested and utilized by the ShinyCam app currently include:
 * Conservation area shapefiles 
 * Species taxonomy data
 
-Data for this project is stored in a [Google Drive folder](https://drive.google.com/drive/folders/0B3DXdzKxrLapdTZ0SFdDd1ZwdmM). Please contact the Tech Leads if you would like to request access permissions.
+Data for this project is stored in a [Google Drive folder](https://drive.google.com/drive/folders/0B_xWBYveFIdUU3lFM2laQ0hrT2s). Please contact the Tech Leads if you would like to request access permissions.
 
 ## TEAM Camera Trap Data:
 Camera trap data associated with the TEAM project are currently available in one CSV file, named `Terrestrial_Vertebrate.csv`. 
