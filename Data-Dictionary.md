@@ -1,4 +1,4 @@
-Data ingested and utilized by the ShinyCam app currently include:
+Raw data ingested, processed, and utilized by the ShinyCam app currently include:
 
 * TEAM camera trap data
 * Marin camera trap data
