@@ -7,6 +7,8 @@ Raw data ingested, processed, and utilized by the ShinyCam app currently include
 
 Data for this project is stored in a [Google Drive folder](https://drive.google.com/drive/folders/0B_xWBYveFIdUU3lFM2laQ0hrT2s). Please contact the Tech Leads if you would like to request access permissions.
 
+In order to only run the Shiny App, you will also need two extra [datasets](https://drive.google.com/drive/folders/0B3DXdzKxrLapdTZ0SFdDd1ZwdmM) that contain attributes from TEAM/Marin Camera Trap Data and some other processed attributes. These datasets are generated with the R scripts located in the folder 'rscripts'.
+
 ## TEAM Camera Trap Data:
 Camera trap data associated with the TEAM project are currently available in one CSV file, named `Terrestrial_Vertebrate.csv`. 
 
