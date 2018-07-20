@@ -20,23 +20,17 @@ Tasks in this category involve implementing best practices in data visualization
 
 **Relevant skills:** R, Shiny, Leaflet
 
-**Tech Lead:** Seward Lee `@sewardlee`
-
 ### Category #2: ETL and Data Exploration
 
 Tasks in this category involve cleaning datasets from CI's projects and calculating metrics that allow land managers and CI staff to quickly find answers to administrative and camera-related questions.
 
-**Relevant skills:** R, some Python/pandas helpful
-
-**Tech Lead:** Gabriela Choy `@gchoy`
+**Relevant skills:** R
 
 ### Category #3: Statistical Modeling
 
 Tasks in this category involve adding statistical modeling functionalities to the ShinyCam app, allowing users to better study and forecast ecological trends. 
 
 **Relevant skills:** R
-
-**Tech Lead:** Alex Rodriguez `@arodriguezca`
 
 ## Reporting Bugs
 
