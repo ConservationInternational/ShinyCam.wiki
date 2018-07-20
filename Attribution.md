@@ -1,12 +1,9 @@
-ShinyCam is a software application that provides interactive dashboards for the wildlife monitoring community to track the health and status of animal populations. Using camera trap data collected from CI-affiliated projects, ShinyCam provides metrics, charts, and heat maps that surface important patterns for land managers to understand the state of wildlife on their lands.
+ShinCam initially started by the need to better understand and ananlyze some larger camera trap datasets, the TEAM Network and the Marin Wildlife Picture Index. (See below for more information).
 
-The ShinyCam Project is a collaboration between [Conservation International](http://www.conservation.org/Pages/default.aspx) (CI) and [DataKind San Francisco](http://www.datakind.org/chapters/datakind-sf) (DKSF). ShinyCam originated as a project developed at DKSF's August 2016 DataDive. See the [DataKind blog post](http://www.datakind.org/blog/datakind-san-franciscos-third-datadive) regarding the DataDive for more information.
+The ShinyCam Project is a collaboration between [Conservation International](http://www.conservation.org/Pages/default.aspx) (CI) and [DataKind San Francisco](http://www.datakind.org/chapters/datakind-sf) (DKSF). ShinyCam originated as a project developed at DKSF's August 2016 DataDive. See the [DataKind blog post](http://www.datakind.org/blog/datakind-san-franciscos-third-datadive) regarding the DataDive for more information. Additional work has been provided by Brian Gerber along with Carrie Tribble and Karin Norman. 
 
 ShinyCam is primarily built using the [R language](https://www.r-project.org/) and [Shiny web framework](https://shiny.rstudio.com/). 
 
-## Project Background
-
-ShinyCam works with the metadata of photos captured by camera traps deployed in conservation areas. ShinyCam currently uses data from the following projects: 
 
 ### Tropical Ecology Assessment and Monitoring (TEAM) Network 
 
