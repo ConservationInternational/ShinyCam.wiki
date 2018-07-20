@@ -1,13 +1,7 @@
-Data for this project is stored in a [Google Drive folder](https://drive.google.com/drive/folders/0BzoemeOsgjRIb2R1ZWo5YjBCRHc). Please contact the Tech Leads if you would like to request access permissions.
 
-Raw data for this project currently include:
+_**# NEEDS TO BE UPDATED TO DESCRIBE THE CURRENT PROCESS/WORKFLOW AND DATASET IMPORT**_
 
-* [TEAM camera trap data](https://drive.google.com/drive/folders/0BxS3pH2oTOcFRVlEakdnczdhNEU)
-* [Marin camera trap data](https://drive.google.com/drive/folders/0B_xWBYveFIdUUGNKWVVuRTk1T28)
-* [Conservation area shapefiles](https://drive.google.com/drive/folders/0B_xWBYveFIdUZm9Cb1EzZ2FkZTg) 
-* [Species taxonomy data](https://drive.google.com/drive/folders/0BxS3pH2oTOcFTVBtOE5KZWNORGc)
-
-Data processing scripts located in the `rscripts` folder transform and standardize the raw TEAM/Marin camera trap data listed above to produce [two processed datasets](https://drive.google.com/drive/folders/0B-FW-089D6xZenNzNDJDMFE4cjQ) that are fed into the Shiny app:
+Data processing scripts located in the `rscripts` folder transform and standardize the camera trap data to produce a series of files that are used by ShinyCam
 * `team_rate_of_detection.csv`
 * `rate_of_detection_MARIN_total.csv`  
 
@@ -123,3 +117,5 @@ GIS shapefiles are currently used by the ShinyCamp app to define park boundaries
 The ShinyCam app ingests data relating to species name, taxonomy, and conservation status from two CSV files:
 * `taxonomy_scientific_name_20160813.csv`
 * `taxonomy_red_list_status_20160813.csv`
+
+# Background information for this project is available here. (https://drive.google.com/drive/folders/0BzoemeOsgjRIb2R1ZWo5YjBCRHc). 
